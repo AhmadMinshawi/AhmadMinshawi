@@ -8,8 +8,8 @@ Portfolio: https://ahmadminshawi.vercel.app
 Behance: https://www.behance.net/ahmad_minshawi
 
 Things I build:
-Flowen, a work-organisation platform: https://flowen-ten.vercel.app
-Faheem, a finance tracker: https://faheem-finance.vercel.app
+- Flowen, a work-organisation platform: https://flowen-ten.vercel.app
+- Faheem, a finance tracker: https://faheem-finance.vercel.app
 
 Open to freelance and full-time work.
 ah.minshawi72@gmail.com
