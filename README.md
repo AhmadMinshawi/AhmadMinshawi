@@ -8,8 +8,7 @@ I edit talking-head and interview videos, brand films and product campaigns, and
 - Behance: https://www.behance.net/ahmad_minshawi
 
 Things I've built:
-- Flowen, work management for teams and freelancers: https://flowen-ten.vercel.app
-- Folio, script sheets for video projects, built inside Flowen
+- Flowen, work management for teams and freelancers, with Folio script sheets inside: https://flowen-ten.vercel.app
 - Faheem, a daily expense tracker: https://faheem-finance.vercel.app
 
 Open to freelance and full-time work.
